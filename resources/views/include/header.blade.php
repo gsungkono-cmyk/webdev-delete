@@ -1,6 +1,6 @@
 <nav class="navbar navbar-expand-lg navbar-dark py-3 px-md-4" style="background: linear-gradient(135deg,#00398e,#3578db);">
     <div class="container-fluid">
-        <a class="navbar-brand fw-bold fs-4 tracking-tight" href="#">ISB Commerce Mantap Jiwa Gacor IZINN</a>
+        <a class="navbar-brand fw-bold fs-4 tracking-tight" href="#">ISB DIkasihh Paham Anjaaayyy IZINN</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
