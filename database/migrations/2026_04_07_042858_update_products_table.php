@@ -13,9 +13,8 @@ return new class extends Migration
     {
         Schema::table('products', function (Blueprint $table) {
             //
-            $table->integer('stock')->default(0);
-            $table->decimal('price',12,2)->change();
-            $table->renameColumn('description', 'details');
+          $table->string('image_path')->nullable();
+               
         });
     }
 
@@ -26,9 +25,7 @@ return new class extends Migration
     {
         Schema::table('products', function (Blueprint $table) {
             //
-            $table->dropColumn('stock');
-            $table->decimal('price', 10, 2)->change();
-            $table->renameColumn('details', 'description');
+            $table->dropColumn('image_path');
         });
     }
 };
